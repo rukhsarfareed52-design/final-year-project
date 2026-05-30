@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="@drawable/bgimage">
+
+    <TextView
+    android:id="@+id/headerTitle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:text="SOS - Women's Safety"
+    android:textColor="#FFFFFF"
+    android:textSize="22sp"
+    android:textStyle="bold"
+    android:background="@drawable/header_ribbon"
+    android:padding="16dp" />
+
+
+    <!-- SOS Button -->
+    <FrameLayout
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="143dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical">
+
+
+            <Button
+                android:id="@+id/SOSButton"
+                android:layout_width="150dp"
+                android:layout_height="150dp"
+                android:background="@drawable/shield_button"
+                android:gravity="center"
+                android:padding="20dp"
+                android:text="SOS"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:textSize="25dp"/>
+        </LinearLayout>
+
+        <!-- Invisible Button on Top for Click -->
+
+    </FrameLayout>
+
+    <!-- Location Display -->
+
+
+    <TextView
+        android:id="@+id/locationText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="14dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/location_banner"
+        android:drawableStart="@drawable/baseline_location_on_24"
+        android:drawablePadding="20dp"
+        android:gravity="center_vertical"
+        android:padding="12dp"
+        android:text="Location: Not yet retrieved"
+        android:textColor="#F4EFEF"
+        android:textSize="16sp" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="70dp"
+        android:layout_marginHorizontal="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/neon_green_border"
+            android:padding="8dp"
+            android:drawablePadding="12dp"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground">
+
+            <ImageView
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:src="@drawable/baseline_contacts_24"
+                android:drawablePadding="8dp"
+                android:contentDescription="Contacts Icon"
+                />
+
+            <Button
+                android:id="@+id/manageContacts"
+                android:layout_width="0.5dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="0.5"
+                android:text="Manage Contacts"
+                android:textColor="#FEFFFD"
+                android:background="#00000000"
+                android:textSize="16sp"
+                android:gravity="center_vertical" />
+
+        </LinearLayout>
+    </FrameLayout>
+
+
+
+
+
+</LinearLayout>
